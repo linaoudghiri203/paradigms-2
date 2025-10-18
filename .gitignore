@@ -1,0 +1,9 @@
+.DS_Store
+/.gradle
+/build
+/out
+*.jar
+*.class
+__pycache__/
+*.pyc
+.idea/
