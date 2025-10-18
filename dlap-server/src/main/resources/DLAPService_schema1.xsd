@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" targetNamespace="http://ws.dlap.sse.aui.ma/" xmlns:tns="http://ws.dlap.sse.aui.ma/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="getRequestCount" type="tns:getRequestCount"/>
+
+  <xs:element name="getRequestCountResponse" type="tns:getRequestCountResponse"/>
+
+  <xs:element name="getStatusDistribution" type="tns:getStatusDistribution"/>
+
+  <xs:element name="getStatusDistributionResponse" type="tns:getStatusDistributionResponse"/>
+
+  <xs:complexType name="getRequestCount">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="getRequestCountResponse">
+    <xs:sequence>
+      <xs:element name="return" type="tns:count" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="count">
+    <xs:sequence>
+      <xs:element name="lines" type="xs:int"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="getStatusDistribution">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="getStatusDistributionResponse">
+    <xs:sequence>
+      <xs:element name="return" type="tns:status" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="status">
+    <xs:sequence>
+      <xs:element name="c200" type="xs:int"/>
+      <xs:element name="c400" type="xs:int"/>
+      <xs:element name="c500" type="xs:int"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>
+

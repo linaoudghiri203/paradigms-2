@@ -1,0 +1,62 @@
+jBava {¸
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}plugins { id 'application' }
+
+repositories { mavenCentral() }
+
+dependencies {
+    implementation 'com.sun.xml.ws:jaxws-rt:2.3.5'
+}
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(17) }
+}
+
+applugins { id 'application' }
+
+repositories { mavenCentral() }
+
+dependencies {
+    implementation 'com.sun.xml.ws:jaxws-rt:2.3.5'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+application {
+    mainClass = 'ma.aui.sse.dlap.ws.Provider'
+}plication {
+    mainClass = 'ma.aui.sse.dlap.ws.Provider'
+}
+cat > build.gradle << 'EOF'
+plugins { id 'application' }
+
+repositories { mavenCentral() }
+
+dependencies {
+    implementation 'com.sun.xml.ws:jaxws-rt:2.3.5'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+application {
+    mainClass = 'ma.aui.sse.dlap.ws.Provider'
+}
+EOF
+
+
+
+
+¸¸
+
+
+
+
+
+“cat > 
